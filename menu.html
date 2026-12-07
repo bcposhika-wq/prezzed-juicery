@@ -1,0 +1,130 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Our Menu | Prezzed Juicery</title>
+  <meta name="description" content="Explore the illustrative Prezzed Juicery juice and smoothie menu.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+
+<div class="ticker">
+  <div class="ticker-track">
+    FRESHLY BLENDED · NATURALLY DELICIOUS · A LITTLE GOODNESS EVERY DAY ·
+    FRESHLY BLENDED · NATURALLY DELICIOUS · A LITTLE GOODNESS EVERY DAY ·
+  </div>
+</div>
+
+<header class="site-header">
+  <a class="logo" href="index.html">prezzed<span>.</span></a>
+  <button class="menu-toggle" aria-label="Toggle navigation">☰</button>
+
+  <nav class="nav-links">
+    <a href="index.html">HOME</a>
+    <a class="active" href="menu.html">MENU</a>
+    <a href="about.html">OUR STORY</a>
+    <a href="contact.html">CONTACT</a>
+  </nav>
+
+  <button class="cart-button" data-cart-open>
+    BAG <span class="cart-count">0</span>
+  </button>
+</header>
+
+<main>
+
+  <section class="page-banner green-banner">
+    <span class="doodle banner-doodle-one">✳</span>
+    <span class="doodle banner-doodle-two">✿</span>
+
+    <p class="eyebrow yellow-text">THE FLAVOUR COLLECTION</p>
+    <h1>Something good<br><em>is brewing.</em></h1>
+    <p>Fresh ideas. Beautiful blends. Your kind of goodness.</p>
+  </section>
+
+  <section class="section menu-section">
+    <div class="section-heading">
+      <div>
+        <p class="eyebrow">PICK YOUR PLEASURE</p>
+        <h2>Find your <em>favourite.</em></h2>
+      </div>
+    </div>
+
+    <div class="menu-toolbar">
+      <div class="filter-buttons">
+        <button class="filter-btn active" data-filter="all">ALL</button>
+        <button class="filter-btn" data-filter="juice">JUICES</button>
+        <button class="filter-btn" data-filter="smoothie">SMOOTHIES</button>
+        <button class="filter-btn" data-filter="wellness">WELLNESS</button>
+      </div>
+
+      <input type="search" id="menu-search" placeholder="Search flavours..." aria-label="Search products">
+    </div>
+
+    <div class="product-grid menu-grid" id="menu-products"></div>
+
+    <p class="menu-disclaimer">
+      Product names, descriptions and prices are illustrative sample
+      content for this academic website project.
+    </p>
+  </section>
+
+  <section class="menu-bottom">
+    <p class="eyebrow yellow-text">A LITTLE SOMETHING FOR EVERY MOOD</p>
+    <h2>Find your flavour.<br><em>Feel the freshness.</em></h2>
+    <a href="contact.html" class="cream-button">SAY HELLO ↗</a>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="footer-main">
+    <div>
+      <a class="logo footer-logo" href="index.html">prezzed<span>.</span></a>
+      <p>A little more goodness in every sip.</p>
+    </div>
+
+    <div class="footer-links">
+      <a href="index.html">HOME</a>
+      <a href="menu.html">MENU</a>
+      <a href="about.html">OUR STORY</a>
+      <a href="contact.html">CONTACT</a>
+    </div>
+  </div>
+
+  <p class="footer-note">
+    © 2026 Prezzed Juicery. Independent academic redesign concept.
+    Not an official or authorised business website. Sample content only.
+  </p>
+</footer>
+
+<div class="cart-overlay"></div>
+
+<aside class="cart-drawer" aria-label="Shopping cart">
+  <div class="cart-header">
+    <h2>Your Bag</h2>
+    <button class="cart-close" aria-label="Close cart">×</button>
+  </div>
+
+  <div class="cart-items"></div>
+
+  <div class="cart-footer">
+    <div class="cart-total">
+      <span>Total</span>
+      <strong>₹0</strong>
+    </div>
+    <button class="dark-button checkout-button">COPY DEMO ORDER</button>
+    <p class="small-note">Demo only. No real orders or payments.</p>
+  </div>
+</aside>
+
+</body>
+</html>
